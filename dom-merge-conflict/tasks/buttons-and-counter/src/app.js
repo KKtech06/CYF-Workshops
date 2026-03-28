@@ -21,6 +21,7 @@ export function App() {
     `;
   body.appendChild(main);
 
+  //If you click the button, it will increment the number in the counter
   const button = body.querySelector("#increment");
   const counter = body.querySelector("#counter");
   button.addEventListener("click", () => {
